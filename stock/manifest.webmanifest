@@ -1,6 +1,6 @@
 {
-  "name": "我關心的股市",
-  "short_name": "我關心的股市",
+  "name": "慢慢滾",
+  "short_name": "慢慢滾",
   "description": "股數複利・低維護監聽：ANT 賣出警戒、NVDA 買回監聽、複利模擬",
   "start_url": "./",
   "scope": "./",
