@@ -1,6 +1,6 @@
 # 慢慢滾
 
-個人股市監聽與股數複利模擬（PWA），網址 https://joeyaj.github.io/stock/
+個人股市監聽與股數複利模擬（PWA），網址 https://joeyaj.github.io/joey-investing/
 
 - 這裡只有網頁程式，持股與設定存在後端，要通行碼才能讀取。
 - 提醒只是警告，不會下單；模擬是假設推算，不是預測；稅金未計。
