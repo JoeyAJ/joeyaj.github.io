@@ -1,5 +1,5 @@
 // 我關心的股市 service worker：離線外殼快取 + 推播通知
-const CACHE = "wgx-v2";
+const CACHE = "wgx-v3";
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./app.js", "./app.css", "./icon-192.png"])).catch(() => {}));
   self.skipWaiting();
