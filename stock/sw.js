@@ -1,5 +1,5 @@
-// 我關心的股市 service worker：離線外殼快取 + 推播通知
-const CACHE = "wgx-v3";
+// 慢慢滾 service worker：離線外殼快取 + 推播通知
+const CACHE = "wgx-v4";
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./app.js", "./app.css", "./icon-192.png"])).catch(() => {}));
   self.skipWaiting();
@@ -19,7 +19,7 @@ self.addEventListener("fetch", (e) => {
   );
 });
 self.addEventListener("push", (e) => {
-  let d = { title: "我關心的股市", body: "" };
+  let d = { title: "慢慢滾", body: "" };
   try { d = e.data.json(); } catch { if (e.data) d.body = e.data.text(); }
   e.waitUntil(self.registration.showNotification(d.title, { body: d.body, icon: "icon-192.png", badge: "icon-192.png" }));
 });
