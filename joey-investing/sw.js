@@ -1,5 +1,5 @@
 // 慢慢滾 service worker：離線外殼快取 + 推播通知
-const CACHE = "joey-investing-v6";
+const CACHE = "joey-investing-v7";
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./app.js", "./app.css", "./icon-192.png"])).catch(() => {}));
   self.skipWaiting();
